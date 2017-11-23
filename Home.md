@@ -1,0 +1,1 @@
+This is a sample chat-app with firebase and angular.
